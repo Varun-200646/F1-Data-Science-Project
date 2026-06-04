@@ -1,0 +1,26 @@
+circuit_id,circuit_name,country,city,lat,lng,lap_length_km,corners_count,avg_top_speed_kmh,downforce_level,street_circuit,overtaking_difficulty,tyre_degradation,safety_car_probability,altitude_m
+monaco,Monaco Grand Prix,Monaco,Monte Carlo,43.7347,7.4205,3.337,19,160,9,1,10,6,0.72,7
+baku,Azerbaijan Grand Prix,Azerbaijan,Baku,40.3725,49.8533,6.003,20,210,4,1,7,5,0.68,0
+singapore,Singapore Grand Prix,Singapore,Singapore,1.2914,103.8644,5.063,23,175,8,1,9,7,0.65,15
+jeddah,Saudi Arabian Grand Prix,Saudi Arabia,Jeddah,21.6319,39.1044,6.174,27,252,4,1,6,6,0.55,7
+las_vegas,Las Vegas Grand Prix,USA,Las Vegas,36.1716,-115.1391,6.201,17,290,3,1,5,5,0.48,620
+miami,Miami Grand Prix,USA,Miami,25.958,-80.2389,5.412,19,255,5,1,6,6,0.50,2
+monza,Italian Grand Prix,Italy,Monza,45.6156,9.2811,5.793,11,355,1,0,3,4,0.32,162
+spa,Belgian Grand Prix,Belgium,Spa,50.4372,5.9714,7.004,19,310,3,0,4,5,0.45,401
+silverstone,British Grand Prix,UK,Silverstone,52.0786,-1.0169,5.891,18,300,4,0,5,5,0.38,153
+canada,Canadian Grand Prix,Canada,Montreal,45.5048,-73.5226,4.361,14,290,3,0,4,5,0.42,22
+austria,Austrian Grand Prix,Austria,Spielberg,47.2197,14.7647,4.326,10,295,3,0,3,7,0.35,660
+bahrain,Bahrain Grand Prix,Bahrain,Sakhir,26.0325,50.5106,5.412,15,225,7,0,6,8,0.38,7
+hungary,Hungarian Grand Prix,Hungary,Budapest,47.5789,19.2486,4.381,14,195,9,0,9,7,0.28,264
+barcelona,Spanish Grand Prix,Spain,Barcelona,41.57,2.2611,4.657,16,220,8,0,8,8,0.30,109
+abu_dhabi,Abu Dhabi Grand Prix,UAE,Abu Dhabi,24.4672,54.6031,5.281,16,320,5,0,5,6,0.30,3
+cota,United States Grand Prix,USA,Austin,30.1328,-97.6411,5.513,20,305,6,0,5,6,0.42,161
+suzuka,Japanese Grand Prix,Japan,Suzuka,34.8431,136.5407,5.807,18,290,7,0,6,7,0.35,37
+melbourne,Australian Grand Prix,Australia,Melbourne,-37.8497,144.968,5.278,16,285,5,0,4,5,0.48,17
+zandvoort,Dutch Grand Prix,Netherlands,Zandvoort,52.3888,4.5409,4.259,14,240,7,0,8,7,0.38,10
+brazil,Brazilian Grand Prix,Brazil,Sao Paulo,-23.7036,-46.6997,4.309,15,295,5,0,5,6,0.52,785
+mexico,Mexico City Grand Prix,Mexico,Mexico City,19.4042,-99.0907,4.304,17,370,5,0,6,5,0.33,2240
+imola,Emilia Romagna Grand Prix,Italy,Imola,44.3439,11.7167,4.909,19,260,6,0,7,6,0.45,37
+china,Chinese Grand Prix,China,Shanghai,31.3389,121.2201,5.451,16,320,5,0,5,6,0.40,5
+qatar,Qatar Grand Prix,Qatar,Lusail,25.49,51.4542,5.38,16,305,6,0,4,9,0.30,36
+portugal,Portuguese Grand Prix,Portugal,Portimao,37.227,-8.6267,4.684,15,285,5,0,4,6,0.33,108
